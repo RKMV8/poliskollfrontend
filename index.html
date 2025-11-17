@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="sv">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Integritetspolicy - Poliskoll</title>
+		<link rel="stylesheet" href="/src/style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<h1>Integritetspolicy för Poliskoll</h1>
+				<p class="last-updated">Senast uppdaterad: 2025-11-17</p>
+			</header>
+
+			<main>
+				<section>
+					<h2>1. Inledning</h2>
+					<p>
+						Denna integritetspolicy beskriver hur Poliskoll ("vi",
+						"appen") samlar in, använder och skyddar dina
+						personuppgifter när du använder vår mobilapplikation.
+					</p>
+					<p>
+						<strong>Viktigt:</strong> Poliskoll är INTE officiellt
+						kopplad till Polisen. Vi är en oberoende tjänst som
+						använder offentligt tillgänglig data från Polisens API.
+					</p>
+				</section>
+
+				<section>
+					<h2>2. Vilken data samlar vi in?</h2>
+					<h3>2.1 Platsdata</h3>
+					<ul>
+						<li>
+							<strong>GPS-koordinater:</strong> För att visa
+							händelser i ditt valda område
+						</li>
+						<li>
+							<strong>Användning:</strong> Endast för att beräkna
+							avstånd till polishändelser
+						</li>
+						<li>
+							<strong>Lagring:</strong> Lagras lokalt på din enhet
+							och i våra servrar för notifikationsfunktionen
+						</li>
+					</ul>
+
+					<h3>2.2 Notifikationsdata</h3>
+					<ul>
+						<li>
+							<strong>FCM-token:</strong> För att skicka
+							push-notifikationer om nya händelser
+						</li>
+						<li>
+							<strong>Valda områden:</strong> Geografiska områden
+							du valt att få notifikationer för
+						</li>
+						<li>
+							<strong>Händelsetyper:</strong> Vilka typer av
+							polishändelser du vill få notifikationer om
+						</li>
+					</ul>
+
+					<h3>2.3 Tekniska data</h3>
+					<ul>
+						<li>
+							<strong>Appanvändning:</strong> Grundläggande
+							användningsstatistik för att förbättra appen
+						</li>
+						<li>
+							<strong>Felrapporter:</strong> Automatisk insamling
+							av kraschrapporter
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>3. Varför samlar vi in denna data?</h2>
+					<ul>
+						<li>
+							<strong>Kärnfunktionalitet:</strong> Visa relevanta
+							polishändelser baserat på din plats
+						</li>
+						<li>
+							<strong>Notifikationer:</strong> Skicka
+							push-notifikationer om nya händelser i dina valda
+							områden
+						</li>
+						<li>
+							<strong>Appförbättring:</strong> Förstå hur appen
+							används för att förbättra funktionaliteten
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>4. Tredjepartstjänster</h2>
+					<h3>4.1 Polisens öppna API</h3>
+					<ul>
+						<li>
+							<strong>Datakälla:</strong> Vi hämtar händelsedata
+							från Polisens offentliga API
+						</li>
+						<li>
+							<strong>Länk:</strong>
+							<a
+								href="https://polisen.se/api/events"
+								target="_blank"
+								>https://polisen.se/api/events</a
+							>
+						</li>
+					</ul>
+
+					<h3>4.2 Firebase (Google)</h3>
+					<ul>
+						<li>
+							<strong>Syfte:</strong> Push-notifikationer via
+							Firebase Cloud Messaging (FCM)
+						</li>
+						<li>
+							<strong>Data:</strong> FCM-tokens,
+							notifikationsinnehåll
+						</li>
+						<li>
+							<strong>Integritetspolicy:</strong>
+							<a
+								href="https://firebase.google.com/support/privacy"
+								target="_blank"
+								>Firebase Privacy</a
+							>
+						</li>
+					</ul>
+
+					<h3>4.3 Supabase</h3>
+					<ul>
+						<li>
+							<strong>Syfte:</strong> Databas för att lagra
+							användarområden och händelsedata
+						</li>
+						<li>
+							<strong>Data:</strong> Användarområden, FCM-tokens,
+							händelsehistorik
+						</li>
+						<li>
+							<strong>Integritetspolicy:</strong>
+							<a
+								href="https://supabase.com/privacy"
+								target="_blank"
+								>Supabase Privacy</a
+							>
+						</li>
+					</ul>
+
+					<h3>4.4 OpenStreetMap/Leaflet</h3>
+					<ul>
+						<li><strong>Syfte:</strong> Kartfunktionalitet</li>
+						<li>
+							<strong>Data:</strong> Kartförfrågningar (ingen
+							personlig data)
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>5. Datalagring och retention</h2>
+					<ul>
+						<li>
+							<strong>Händelsedata:</strong> Automatisk rensning
+							efter 7 dagar
+						</li>
+						<li>
+							<strong>Användarområden:</strong> Lagras tills du
+							tar bort dem eller avinstallerar appen
+						</li>
+						<li>
+							<strong>FCM-tokens:</strong> Lagras tills appen
+							avinstalleras eller token uppdateras
+						</li>
+						<li>
+							<strong>Platsdata:</strong> Lagras endast temporärt
+							för beräkningar
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>6. Dina rättigheter</h2>
+					<h3>6.1 Enligt GDPR har du rätt att:</h3>
+					<ul>
+						<li>
+							<strong>Få tillgång till dina data:</strong> Begära
+							kopia av all data vi har om dig
+						</li>
+						<li>
+							<strong>Rätta fel:</strong> Begära rättelse av
+							felaktig data
+						</li>
+						<li>
+							<strong>Radera data:</strong> Begära radering av
+							dina personuppgifter
+						</li>
+						<li>
+							<strong>Portabilitet:</strong> Få dina data i ett
+							strukturerat, maskinläsbart format
+						</li>
+						<li>
+							<strong>Invända:</strong> Invända mot behandling av
+							dina personuppgifter
+						</li>
+					</ul>
+
+					<h3>6.2 Hur du utövar dina rättigheter:</h3>
+					<ul>
+						<li>
+							<strong>I appen:</strong> De flesta inställningar
+							kan ändras direkt i appen
+						</li>
+						<li>
+							<strong>Kontakt:</strong> Skicka e-post till
+							privacy@poliskoll.se för dataförfrågningar
+						</li>
+						<li>
+							<strong>Avinstallation:</strong> All lokal data
+							raderas när du avinstallerar appen
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>7. Datasäkerhet</h2>
+					<ul>
+						<li>
+							<strong>Åtkomstbegränsning:</strong> Endast behöriga
+							personer har tillgång till servrar
+						</li>
+						<li>
+							<strong>Anonymisering:</strong> Data anonymiseras
+							när det är möjligt
+						</li>
+						<li>
+							<strong>Regelbundna säkerhetsuppdateringar:</strong>
+							Vi håller alla system uppdaterade
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>8. Barn under 13 år</h2>
+					<p>
+						Poliskoll är inte avsedd för barn under 13 år. Vi samlar
+						inte medvetet in personuppgifter från barn under 13 år.
+						Om du är förälder och upptäcker att ditt barn har gett
+						oss personuppgifter, kontakta oss så kommer vi radera
+						informationen omedelbart.
+					</p>
+				</section>
+
+				<section>
+					<h2>9. Ändringar av denna policy</h2>
+					<p>
+						Vi kan uppdatera denna integritetspolicy då och då. Vi
+						kommer att meddela dig om väsentliga ändringar genom:
+					</p>
+					<ul>
+						<li>Notifikation i appen</li>
+						<li>
+							Uppdatering av "Senast uppdaterad" datum på denna
+							sida
+						</li>
+						<li>E-post (om du har gett oss din e-postadress)</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>10. Kontaktuppgifter</h2>
+					<p>
+						Om du har frågor om denna integritetspolicy eller hur vi
+						hanterar dina personuppgifter, kontakta oss:
+					</p>
+					<ul>
+						<li>
+							<strong>E-post:</strong> rickardkarlmartin@gmail.com
+						</li>
+						<li>
+							<strong>Allmänna frågor:</strong>
+							rickardkarlmartin@gmail.com
+						</li>
+					</ul>
+
+					<p>
+						<strong>Ansvarig för personuppgiftsbehandling:</strong
+						><br />
+						rickardkarlmartin@gmail.com
+					</p>
+				</section>
+
+				<section>
+					<h2>11. Rättslig grund för behandling</h2>
+					<p>
+						Vår behandling av personuppgifter baseras på följande
+						rättsliga grunder enligt GDPR:
+					</p>
+					<ul>
+						<li>
+							<strong>Samtycke (Art. 6.1a):</strong> För
+							notifikationer och platsbaserade tjänster
+						</li>
+						<li>
+							<strong>Berättigat intresse (Art. 6.1f):</strong>
+							För appens kärnfunktionalitet och förbättringar
+						</li>
+						<li>
+							<strong>Fullgörande av avtal (Art. 6.1b):</strong>
+							För att leverera de tjänster du begärt
+						</li>
+					</ul>
+				</section>
+			</main>
+
+			<footer>
+				<p>
+					&copy; 2025 Poliskoll. Denna app är inte officiellt kopplad
+					till Polisen.
+				</p>
+			</footer>
+		</div>
+	</body>
+</html>
